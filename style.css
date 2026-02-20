@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+  color: white;
+  width: 280px;
+}
+
+.card {
+  padding: 20px;
+}
+
+h1 {
+  font-size: 18px;
+  margin-bottom: 18px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.toggle-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Toggle */
+.switch {
+  position: relative;
+  width: 46px;
+  height: 24px;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  background: #333;
+  border-radius: 50px;
+  inset: 0;
+  transition: 0.3s;
+}
+
+.slider:before {
+  content: "";
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+input:checked + .slider {
+  background: linear-gradient(90deg, #ff0033, #ff4d4d);
+  box-shadow: 0 0 8px rgba(255, 0, 60, 0.6);
+}
+
+input:checked + .slider:before {
+  transform: translateX(22px);
+}
+
+/* Controls */
+.control {
+  margin-bottom: 18px;
+}
+
+.control label {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+input[type="range"] {
+  width: 100%;
+  margin: 8px 0;
+  accent-color: #ff0033;
+}
+
+#thresholdValue,
+#delayValue {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* Checkbox */
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.checkbox-row input {
+  margin-right: 8px;
+  accent-color: #ff0033;
+}
+
+/* Counter */
+.counter {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}

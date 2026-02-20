@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+  <h1>Shorts Auto Scroll Pro</h1>
+
+  <div class="toggle-row">
+    <span>Enable</span>
+    <label class="switch">
+      <input type="checkbox" id="toggle">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="control">
+    <label>Watch %</label>
+    <input type="range" id="threshold" min="80" max="100">
+    <span id="thresholdValue"></span>
+  </div>
+
+  <div class="control">
+    <label>Delay (ms)</label>
+    <input type="range" id="delay" min="0" max="3000" step="500">
+    <span id="delayValue"></span>
+  </div>
+
+  <div class="checkbox-row">
+    <input type="checkbox" id="onlyNotLiked">
+    <label>Only scroll if NOT liked</label>
+  </div>
+
+  <div class="counter">
+    Watched: <span id="counter"></span>
+  </div>
+
+</div>
+<script src="popup.js"></script>
+</body>
+</html>
