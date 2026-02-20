@@ -24,4 +24,3 @@ Automatically scrolls to the next YouTube Short when a video ends.
 
 MIT License
 
-Buy me a coffe : https://ko-fi.com/s/55c0d8d602 :D
