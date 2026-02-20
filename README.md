@@ -21,4 +21,7 @@ Automatically scrolls to the next YouTube Short when a video ends.
 - Chrome Extension Manifest V3
 
 ## 📄 License
+
 MIT License
+
+Buy me a coffe : https://ko-fi.com/s/55c0d8d602 :D
